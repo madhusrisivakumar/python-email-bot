@@ -1,0 +1,8 @@
+Hello {name},
+
+Welcome to our community! This is a welcome email sent from my Python Email Bot project.
+
+Thank you for being part of this demo.
+
+Regards,
+Madhu

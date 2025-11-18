@@ -1,0 +1,8 @@
+Hello {name},
+
+This is a friendly reminder email sent from my Python Email Bot project.
+
+Please note this is only a demo message.
+
+Regards,
+Madhu

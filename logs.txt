@@ -1,0 +1,14 @@
+[2025-11-18 18:26:41] ---- New run started ----
+[2025-11-18 18:26:41] Sending test email to yourself...
+[2025-11-18 18:26:46] [OK] Email sent to madhusrisivakumar1@gmail.com
+[2025-11-18 18:26:46] Sending bulk emails from contacts.csv...
+[2025-11-18 18:26:50] [OK] Email sent to madhusrisivakumar@gmail.com
+[2025-11-18 18:26:54] [OK] Email sent to 22ece064@vcew.ac.in
+[2025-11-18 18:26:54] Run finished.
+
+[2025-11-18 18:33:51] ---- New run started ----
+[2025-11-18 18:34:15] Option 3: Welcome template bulk email
+[2025-11-18 18:34:20] [OK] Email sent to madhusrisivakumar@gmail.com
+[2025-11-18 18:34:25] [OK] Email sent to 22ece064@vcew.ac.in
+[2025-11-18 18:34:25] Run finished.
+
